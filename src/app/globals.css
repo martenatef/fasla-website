@@ -1,0 +1,114 @@
+﻿@import "tailwindcss";
+
+@theme {
+  --color-primaryPurple: #6900CB;
+  --color-primaryYellow: #FFB800;
+  --color-deepPurple:    #18052B;
+  --color-darkBackground:#08050D;
+  --color-softLilac:     #F5F1FA;
+}
+
+/* Simple CSS custom properties for [var(...)] usage in components */
+:root {
+  --primary-purple:   #6900CB;
+  --deep-purple:      #18052B;
+  --dark-background:  #08050D;
+  --soft-lilac:       #F5F1FA;
+  --primary-yellow:   #FFB800;
+}
+
+html { scroll-behavior: smooth; }
+*     { box-sizing: border-box; }
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--dark-background);
+  color: var(--soft-lilac);
+  margin: 0;
+  padding: 0;
+}
+
+/* ── Buttons ─────────────────────────────────────────────── */
+.btn-primary {
+  background-color: var(--primary-purple);
+  color: #fff;
+  font-weight: 700;
+  padding: 12px 24px;
+  border-radius: 9999px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: none;
+  display: inline-block;
+  text-decoration: none;
+}
+.btn-primary:hover {
+  box-shadow: 0 0 20px rgba(105, 0, 203, 0.55);
+  transform: scale(1.03);
+}
+
+.btn-secondary {
+  background-color: var(--primary-yellow);
+  color: #08050D;
+  font-weight: 700;
+  padding: 12px 24px;
+  border-radius: 9999px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+.btn-secondary:hover {
+  background-color: #e6a600;
+  box-shadow: 0 0 20px rgba(255, 184, 0, 0.55);
+  transform: scale(1.03);
+}
+
+/* ── Typography ──────────────────────────────────────────── */
+.arabic-title {
+  font-family: 'Alexandria', sans-serif;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  color: var(--primary-purple);
+  direction: rtl;
+  line-height: 1.25;
+}
+
+.nav-link {
+  color: #fff;
+  font-size: 15px;
+  transition: color 0.3s;
+  position: relative;
+  text-decoration: none;
+  padding-bottom: 2px;
+}
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--primary-yellow);
+  transition: width 0.3s;
+}
+.nav-link:hover::after { width: 100%; }
+
+.section { padding: 80px 24px; }
+@media (min-width: 768px) { .section { padding: 128px 24px; } }
+
+/* ── Animations ──────────────────────────────────────────── */
+@keyframes float {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50%        { transform: translateY(-20px) rotate(5deg); }
+}
+.animate-float   { animation: float 6s  ease-in-out infinite; }
+.animate-float2  { animation: float 8s  ease-in-out infinite reverse; }
+.animate-float3  { animation: float 7s  ease-in-out infinite; }
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.fade-in-up { animation: fadeInUp 0.8s ease-out forwards; }
+
+/* Language-specific fonts */
+[data-lang="en"] body { font-family: 'Poppins', sans-serif; }
+[data-lang="ar"] body { font-family: 'Alexandria', 'Poppins', sans-serif; }

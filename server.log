@@ -1,0 +1,52 @@
+   ▲ Next.js 15.5.29
+   - Local:        http://localhost:3008
+   - Network:      http://192.168.1.17:3008
+
+ ✓ Starting...
+ ✓ Ready in 1481ms
+ ○ Compiling / ...
+ ✓ Compiled / in 1385ms (601 modules)
+ GET / 200 in 1564ms
+ GET / 200 in 25ms
+ ⚠ Found a change in next.config.js. Restarting the server to apply the changes...
+   ▲ Next.js 15.5.29
+   - Local:        http://localhost:3008
+   - Network:      http://192.168.1.17:3008
+
+ ✓ Starting...
+ ✓ Ready in 1631ms
+ ○ Compiling / ...
+ ✓ Compiled / in 926ms (601 modules)
+ GET / 200 in 1290ms
+ GET / 200 in 23ms
+ GET / 200 in 21ms
+ GET / 200 in 21ms
+ GET / 200 in 21ms
+ GET / 200 in 44ms
+ GET / 200 in 53ms
+ GET / 200 in 30ms
+ GET / 200 in 58ms
+ GET / 200 in 41ms
+ GET / 200 in 44ms
+ GET / 200 in 56ms
+ GET / 200 in 22ms
+ GET / 200 in 20ms
+ GET / 200 in 19ms
+ GET / 200 in 18ms
+ ✓ Compiled /_not-found in 191ms (606 modules)
+ GET /styles 404 in 268ms
+ GET / 200 in 36ms
+ ✓ Compiled in 424ms (623 modules)
+ GET / 200 in 80ms
+ GET / 200 in 20ms
+ GET / 200 in 91ms
+ ✓ Compiled in 593ms (618 modules)
+ GET / 200 in 126ms
+ GET / 200 in 58ms
+ GET / 200 in 57ms
+ GET / 200 in 53ms
+ GET / 200 in 65ms
+ ✓ Compiled in 486ms (618 modules)
+ GET / 200 in 51ms
+ GET / 200 in 128ms
+ GET / 200 in 54ms
